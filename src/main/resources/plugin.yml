@@ -1,0 +1,34 @@
+# Metadata
+name: Inferno-Bossy
+version: 1.0-BETA
+main: dev.ardzik.infernobossy.BossPlugin
+api-version: '1.20'
+folia-supported: true
+
+# Info
+author: Ardzik
+description: Advanced AI-driven custom bosses plugin for Minecraft.
+
+# Integrations
+softdepend:
+  - PlaceholderAPI
+  - Vault
+  - WorldGuard
+  - FancyHolograms
+  - FancyNpcs
+
+# Komenda MUSI być zadeklarowana tutaj, aby serwer o niej wiedział.
+# To jest kluczowy fragment, który prawdopodobnie powoduje błąd.
+commands:
+  iboss:
+    description: Główna komenda pluginu Inferno-Bossy.
+    aliases: [infernobossy, ib]
+
+# Definicje permisji dla administratorów serwera.
+permissions:
+  infernobossy.admin:
+    description: Daje dostęp do wszystkich komend administracyjnych pluginu.
+    default: op
+  infernobossy.admin.reload:
+    description: Daje dostęp do komendy /iboss reload.
+    default: op

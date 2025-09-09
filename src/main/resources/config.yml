@@ -1,0 +1,7 @@
+# Ustaw tutaj strefę czasową swojego serwera. To zapewni, że bossowie
+# będą pojawiać się o właściwej porze, niezależnie od lokalizacji maszyny.
+# Lista stref czasowych: https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: "Europe/Warsaw"
+
+language: "pl"
+plugin-prefix: "&8[&c&lInferno&4&l-Bossy&8] "

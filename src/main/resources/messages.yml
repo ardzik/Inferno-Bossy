@@ -1,0 +1,15 @@
+commands:
+  no-permission: "&cNie masz uprawnień."
+  reload-success: "&aKonfiguracja i pliki bossów zostały pomyślnie przeładowane."
+  reload-fail: "&cWystąpił krytyczny błąd podczas przeładowywania."
+
+  spawn:
+    success: "&aPrzywołano bossa: &e{bossId}"
+    fail-no-boss: "&cNie znaleziono bossa o ID: &e{bossId}"
+    player-only: "&cMusisz być graczem, aby użyć tej komendy bez podawania fizycznej lokalizacji."
+
+  # NOWA SEKCJA
+  kill:
+    success: "&aPomyślnie zabito bossa: {bossName}"
+    fail-no-boss-found: "&cNie patrzysz na żadnego bossa lub jest on zbyt daleko."
+    killall-success: "&aZabito &e{count} &abossów."

@@ -1,0 +1,54 @@
+id: "iron_golem"
+display-name: "&c&lŻelazny Tytan"
+entity-type: "IRON_GOLEM"
+
+boss-bar:
+  title: "{bossName} &c[{hp}/{maxHp} HP] &7({percentHp}%)"
+  color: "RED"
+  style: "SOLID"
+
+messages:
+  on-spawn-broadcast: "&6&l[ALERT] &ePotężny {bossName} &epojawił się na koordynatach &c{x}, {y}, {z}&e w świecie &c{world}&e!"
+
+stats:
+  health: 500.0
+  damage: 8.0
+  speed: 0.25
+
+loot-table:
+  exp: 5
+  money: 250.50
+  items:
+    - item: DIAMOND
+      chance: 100.0
+      amount: "5-10"
+  commands:
+    - "broadcast &6{player} &epokonał potężnego &c&lŻelaznego Tytana!"
+
+skills:
+  - trigger:
+      type: ON_TIMER
+      period: "12s"
+    action:
+      type: HOMING_SOUL
+      target: NEAREST_PLAYER
+      missile-mob-type: VEX
+      missile-name: "&5Ścigająca Dusza"
+      speed: 0.7
+      duration: "6s"
+      trail-particle: "SOUL_FIRE_FLAME"
+      impact-damage: 10.0
+      impact-radius: 3.0
+      impact-particle: "SOUL"
+      impact-sound: "ENTITY_GENERIC_EXPLODE"
+
+spawn-locations:
+  - "world,152,64,-250"
+  - "world,50,71,-140"
+
+spawn-schedule:
+  type: "TIMED_LIST"
+  entries:
+    - "18:00"
+    - "22:00"
+    - "2025-10-31 21:00"
