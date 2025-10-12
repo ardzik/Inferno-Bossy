@@ -1,3 +1,10 @@
+Niezalecane jest używanie aktualnie tego pluginu, zawiera on błędy.
+
+Zostanie on przepisany w przyszłości.
+
+
+
+
 # 🔥 Inferno-Bossy
 
 <p align="center">
